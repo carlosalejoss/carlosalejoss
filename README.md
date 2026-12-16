@@ -12,7 +12,7 @@ I do this today as an **AI Software Analyst Intern at Integra**, a technology co
 
 <table>
 <tr><td><b>Education</b></td><td>BSc in Computer Engineering (Software Engineering), University of Zaragoza.<br>Erasmus+ year at Università degli Studi di Torino.</td></tr>
-<tr><td><b>Certification</b></td><td>McKinsey Forward Program, December 2026.</td></tr>
+<tr><td><b>Certification</b></td><td><a href="https://www.credly.com/badges/ce67b626-39d6-48f4-b812-49c92dcb74d7/public_url">McKinsey Forward Program</a>, December 2026.</td></tr>
 <tr><td><b>Languages</b></td><td>Spanish (native), English (Cambridge B2), Catalan and Italian (high comprehension).</td></tr>
 <tr><td><b>Open to</b></td><td>Software engineering, Applied AI, Forward Deployed Engineer, Implementation Consulting and Technical Presales roles.<br>EU citizen, willing to relocate worldwide.</td></tr>
 </table>
