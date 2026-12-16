@@ -63,20 +63,27 @@ LLM orchestration, parallel generation with an arbiter model, and local embeddin
 <img src="./assets/stack/kotlin.svg" alt="Kotlin" width="88" />
 </p>
 
-**Frameworks, data and tools**
+**Frameworks and tools**
 
 <p>
 <img src="./assets/stack/react.svg" alt="React" width="88" />
 <img src="./assets/stack/nodejs.svg" alt="Node.js" width="88" />
 <img src="./assets/stack/dotnet.svg" alt=".NET" width="88" />
-<img src="./assets/stack/postgresql.svg" alt="PostgreSQL" width="88" />
 <img src="./assets/stack/docker.svg" alt="Docker" width="88" />
 <img src="./assets/stack/git.svg" alt="Git" width="88" />
 <img src="./assets/stack/github.svg" alt="GitHub" width="88" />
 <img src="./assets/stack/linux.svg" alt="Linux" width="88" />
 </p>
 
-Also: SQL, REST APIs and testing.
+**Data, APIs and testing**
+
+<p>
+<img src="./assets/stack/postgresql.svg" alt="PostgreSQL" width="88" />
+<img src="./assets/stack/openapi.svg" alt="OpenAPI" width="88" />
+<img src="./assets/stack/xunit.svg" alt="xUnit" width="88" />
+</p>
+
+SQL, REST APIs and automated testing.
 
 ## GitHub activity
 
