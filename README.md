@@ -11,10 +11,10 @@ I like the client side of engineering as much as the code. I sit down with clien
 I do this today as an **AI Software Analyst Intern at Integra**, a technology consultancy in Spain. Every project I have worked on has been signed off and contracted by the client.
 
 <table>
-<tr><td><b>Education</b></td><td>BSc in Computer Engineering (Software Engineering), University of Zaragoza, graduating February 2027<br>Erasmus+ year at Università degli Studi di Torino</td></tr>
-<tr><td><b>Certification</b></td><td>McKinsey Forward Program, December 2026</td></tr>
-<tr><td><b>Languages</b></td><td>Spanish (native), English (Cambridge B2), Catalan and Italian (high comprehension)</td></tr>
-<tr><td><b>Open to</b></td><td>Software engineering, applied AI, implementation consulting, technical presales and Forward Deployed Engineer roles<br>EU citizen, willing to relocate worldwide</td></tr>
+<tr><td><b>Education</b></td><td>BSc in Computer Engineering (Software Engineering), University of Zaragoza.<br>Erasmus+ year at Università degli Studi di Torino.</td></tr>
+<tr><td><b>Certification</b></td><td>McKinsey Forward Program, December 2026.</td></tr>
+<tr><td><b>Languages</b></td><td>Spanish (native), English (Cambridge B2), Catalan and Italian (high comprehension).</td></tr>
+<tr><td><b>Open to</b></td><td>Software engineering, Applied AI, Forward Deployed Engineer, Implementation Consulting and Technical Presales roles.<br>EU citizen, willing to relocate worldwide.</td></tr>
 </table>
 
 ## Featured projects
