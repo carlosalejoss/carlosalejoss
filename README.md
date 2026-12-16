@@ -43,11 +43,12 @@ A streaming platform with web and mobile clients on a shared REST API, built in 
 **Applied AI**
 
 <p>
+<img src="./assets/stack/litellm.svg" alt="LiteLLM" width="88" />
 <img src="./assets/stack/onnx.svg" alt="ONNX" width="88" />
 <img src="./assets/stack/opencode.svg" alt="OpenCode" width="88" />
 </p>
 
-LLM orchestration with LiteLLM, parallel generation with an arbiter model, and local embeddings.
+LLM orchestration, parallel generation with an arbiter model, and local embeddings.
 
 **Languages**
 
